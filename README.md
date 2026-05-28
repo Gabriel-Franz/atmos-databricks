@@ -85,7 +85,7 @@ Dashboard Analítico
 
 ## Silver Layer
 
-![Silver Layer](images/silver-unificada.png)
+![Silver Layer](images/silver_unificada.png)
 
 ---
 
