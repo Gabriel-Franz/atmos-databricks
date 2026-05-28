@@ -69,6 +69,32 @@ Dashboard Analítico
 
 ---
 
+# 🖼️ Arquitetura e Componentes
+
+## Dashboard Analítico
+
+![Dashboard](images/dashboard.png)
+
+---
+
+## Bronze Layer
+
+![Bronze Layer](images/bronze.png)
+
+---
+
+## Silver Layer
+
+![Silver Layer](images/silver-unificada.png)
+
+---
+
+## Gold Layer
+
+![Gold Layer](images/gold.png)
+
+---
+
 # 🧠 Decisões Técnicas
 
 ## Delta Lake
